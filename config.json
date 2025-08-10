@@ -1,0 +1,14 @@
+{
+    "TOKEN": "COLOQUE O TOKEN AQUI",
+    "prefix":"!",
+    "access_token":"API DO MERCADO PAGO",
+    "nomebot":"prix",
+    "canalvoz":"",
+    "cor":"#f4d03f",
+    "botao":"SECONDARY",
+    "logpublica":"",
+    "canallogs":"",
+    "catecarrinho":"",
+    "cargovip":"",
+    "fotoembed": ""
+}
